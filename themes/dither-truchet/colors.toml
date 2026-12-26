@@ -1,0 +1,31 @@
+mode = "light"
+
+accent = "#1c1c19"
+selection = "#d2d3cd"
+muted = "#a4a59f"
+
+background = "#f1f2ee"
+dark_background = "#e6e7e2"
+darker_background = "#d9dad4"
+lighter_background = "#dfe0da"
+
+foreground = "#0f0f0d"
+dark_foreground = "#6c6d67"
+light_foreground = "#3a3a36"
+bright_foreground = "#000000"
+
+red = "#9c3a34"
+yellow = "#80661c"
+orange = "#9a5a22"
+green = "#4e6b3a"
+cyan = "#3a6a6a"
+blue = "#3c5878"
+magenta = "#74507a"
+brown = "#54402e"
+
+bright_red = "#7d2e2a"
+bright_yellow = "#665216"
+bright_green = "#3e562e"
+bright_cyan = "#2e5555"
+bright_blue = "#304660"
+bright_magenta = "#5d4062"
